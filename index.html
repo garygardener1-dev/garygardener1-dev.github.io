@@ -1,16 +1,41 @@
 <!DOCTYPE html>
-<html>
-<head><title>TabTally - Bill &amp; Pay Tracker</title></head>
-<body style="font-family:sans-serif;max-width:650px;margin:40px auto;padding:20px;line-height:1.6;">
-  <h1>TabTally — Bill &amp; Pay Tracker</h1>
-  <p>TabTally is a personal finance Android app that helps you track recurring bills, upcoming paydays, and leftover cash before your next paycheck.</p>
-  <h2>Key Features</h2>
-  <ul>
-    <li>Track weekly, bi-weekly, monthly, yearly, and custom recurring bills</li>
-    <li>See exact cash left over before each payday</li>
-    <li>Optional encrypted backup and restore to your private Google Drive AppData folder</li>
-  </ul>
-  <p><a href="/tabtally-privacy">Privacy Policy</a></p>
-  <p>Need help? Contact support using the developer email listed on our Google Play Store page.</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabTally — Bill &amp; Pay Tracker</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 32px 16px; }
+    .card { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+    .header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .logo { width: 72px; height: 72px; border-radius: 16px; object-fit: cover; }
+    h1 { font-size: 1.6rem; margin: 0; }
+    .tag { color: #16a34a; font-weight: 600; font-size: 0.95rem; margin-top: 4px; }
+    .grid { display: grid; gap: 12px; margin: 24px 0; }
+    .item { background: #f1f5f9; padding: 14px 16px; border-radius: 10px; }
+    .footer { border-top: 1px solid #e2e8f0; padding-top: 16px; font-size: 0.9rem; color: #475569; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    a { color: #2563eb; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <img src="logo.png" alt="TabTally Logo" class="logo" />
+      <div>
+        <h1>TabTally — Bill &amp; Pay Tracker</h1>
+        <div class="tag">Free on Google Play &bull; Zero Subscriptions</div>
+      </div>
+    </div>
+    <p>Track recurring bills, upcoming paydays, and exact cash left over before your next paycheque.</p>
+    <div class="grid">
+      <div class="item"><strong>Flexible Pay &amp; Bill Cycles:</strong> Supports weekly, bi-weekly, monthly, yearly, and custom schedules.</div>
+      <div class="item"><strong>Leftover Cash Clarity:</strong> Automatically calculates what is due before your next payday.</div>
+      <div class="item"><strong>Private Cloud Backup:</strong> Optional encrypted backup and restore to your hidden Google Drive AppData folder.</div>
+    </div>
+    <div class="footer">
+      <a href="/tabtally-privacy">Privacy Policy</a>
+      <span>Support: Contact via our Google Play Store listing</span>
+    </div>
+  </div>
 </body>
 </html>
